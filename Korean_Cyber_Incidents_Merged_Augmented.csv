@@ -1,0 +1,251 @@
+Year,Country,Attack_ID,Attack_Type,Attack_Vector,Target_Industry,Records_Exposed,Data_Exposure_Type,Data_Sensitivity,Email_Compromised,Malware_Detected,Credential_Theft,Financial_Impact_USD,Response_Time_Days,Source_Attribution
+2016,Korea,KOR-2016-0001,Ransomware,USB/Device,E-commerce,24247,None,High,0,1,0,208520,21,KISA incident reports (public)
+2023,Korea,KOR-2023-0002,DDoS,Third-party/Supply Chain,Retail,0,None,High,0,0,0,706908,11,KISA incident reports (public)
+2018,Korea,KOR-2018-0003,Data Breach,Email,SMB,10087,None,Medium,1,0,1,723763,23,Open-source dataset (Kaggle/HuggingFace) + public reports
+2018,Korea,KOR-2018-0004,Supply Chain Attack,Cloud Breach,Retail,7605,Personal Data,Low,0,0,0,412768,8,Police cybercrime statistics (public)
+2021,Korea,KOR-2021-0005,Insider Leak,Network Intrusion,E-commerce,7639,Health Records,High,0,0,1,322588,8,KISA incident reports (public)
+2016,Korea,KOR-2016-0006,SQL Injection,Credential Theft,Healthcare,1685,Credentials,Low,0,0,1,81313,1,KISA + public breach lists (merged)
+2015,Korea,KOR-2015-0007,Supply Chain Attack,Web Exploit,SMB,19479,Academic Records,Low,0,0,0,22407,2,KISA incident reports (public)
+2023,Korea,KOR-2023-0008,Malware,Credential Theft,Retail,77557,None,Medium,0,1,1,182267,14,KISA incident reports (public)
+2015,Korea,KOR-2015-0009,Data Breach,Web Exploit,E-commerce,2417,Personal Data,Low,0,0,0,86685,15,Open-source dataset (Kaggle/HuggingFace) + public reports
+2019,Korea,KOR-2019-0010,Supply Chain Attack,Network Intrusion,IT Company,3357,Financial Data,High,0,0,0,362709,6,KISA + public breach lists (merged)
+2016,Korea,KOR-2016-0011,Zero-Day Exploit,Misconfiguration,Education,9414,Financial Data,Medium,0,1,0,69488,36,Open-source dataset (Kaggle/HuggingFace) + public reports
+2021,Korea,KOR-2021-0012,Malware,USB/Device,SMB,13145,Personal Data,Medium,0,1,0,67313,23,Police cybercrime statistics (public)
+2015,Korea,KOR-2015-0013,Insider Leak,Cloud Breach,Telecom,3087,Credentials,High,0,0,1,312659,9,KISA + public breach lists (merged)
+2018,Korea,KOR-2018-0014,Supply Chain Attack,Phishing Link,Telecom,2713,Financial Data,High,0,0,1,309058,22,Police cybercrime statistics (public)
+2023,Korea,KOR-2023-0015,Credential Stuffing,Third-party/Supply Chain,E-commerce,16409,Academic Records,Low,1,0,1,215305,10,KISA + public breach lists (merged)
+2018,Korea,KOR-2018-0016,Phishing,Phishing Link,SMB,2266,Personal Data,High,1,0,1,34046,8,KISA incident reports (public)
+2017,Korea,KOR-2017-0017,Phishing,Web Exploit,Telecom,47502,Credentials,High,1,0,0,353085,7,Open-source dataset (Kaggle/HuggingFace) + public reports
+2023,Korea,KOR-2023-0018,Malware,Email,SMB,19710,Personal Data,Medium,1,1,1,134475,5,KISA + public breach lists (merged)
+2020,Korea,KOR-2020-0019,DDoS,Third-party/Supply Chain,E-commerce,0,None,High,0,0,0,433502,26,KISA incident reports (public)
+2019,Korea,KOR-2019-0020,Credential Stuffing,Misconfiguration,Education,40844,None,Low,1,0,1,1765,10,KISA + public breach lists (merged)
+2023,Korea,KOR-2023-0021,Zero-Day Exploit,Network Intrusion,Government,19880,Financial Data,High,0,1,0,542663,8,KISA incident reports (public)
+2024,Korea,KOR-2024-0022,Insider Leak,Email,Manufacturing,10691,Health Records,High,1,0,1,81900,1,KISA + public breach lists (merged)
+2018,Korea,KOR-2018-0023,Ransomware,Web Exploit,Government,35419,Academic Records,High,0,1,0,656872,13,KISA incident reports (public)
+2023,Korea,KOR-2023-0024,Phishing,Phishing Link,Education,44544,Financial Data,Low,1,0,1,358490,6,KISA + public breach lists (merged)
+2023,Korea,KOR-2023-0025,Zero-Day Exploit,USB/Device,Telecom,20612,None,Low,0,1,0,711410,13,Police cybercrime statistics (public)
+2019,Korea,KOR-2019-0026,SQL Injection,Phishing Link,IT Company,87340,Academic Records,Low,0,0,1,535923,23,KISA incident reports (public)
+2018,Korea,KOR-2018-0027,Data Breach,Credential Theft,Healthcare,14830,Credentials,High,0,0,1,160297,15,Police cybercrime statistics (public)
+2024,Korea,KOR-2024-0028,Data Breach,Web Exploit,Finance,1230,Personal Data,Medium,0,0,0,184098,18,Police cybercrime statistics (public)
+2016,Korea,KOR-2016-0029,Ransomware,Web Exploit,IT Company,78705,Health Records,Medium,0,1,0,94518,4,Open-source dataset (Kaggle/HuggingFace) + public reports
+2018,Korea,KOR-2018-0030,Credential Stuffing,Phishing Link,Education,7316,Academic Records,High,1,0,1,524620,17,Open-source dataset (Kaggle/HuggingFace) + public reports
+2018,Korea,KOR-2018-0031,DDoS,Third-party/Supply Chain,Healthcare,0,None,High,0,0,0,91071,20,Open-source dataset (Kaggle/HuggingFace) + public reports
+2022,Korea,KOR-2022-0032,Ransomware,Email,Healthcare,15010,Health Records,Medium,1,1,1,540593,5,KISA incident reports (public)
+2018,Korea,KOR-2018-0033,Data Breach,Misconfiguration,Government,9016,Academic Records,Medium,0,0,0,132367,3,Police cybercrime statistics (public)
+2019,Korea,KOR-2019-0034,Supply Chain Attack,Web Exploit,Government,19059,Credentials,Medium,0,0,0,328316,14,KISA incident reports (public)
+2015,Korea,KOR-2015-0035,Credential Stuffing,Web Exploit,Finance,10081,Financial Data,Low,1,0,1,174611,8,Police cybercrime statistics (public)
+2021,Korea,KOR-2021-0036,Supply Chain Attack,USB/Device,Manufacturing,8855,Personal Data,Low,0,0,0,9316,12,Police cybercrime statistics (public)
+2021,Korea,KOR-2021-0037,Ransomware,Cloud Breach,Telecom,21695,Academic Records,Low,0,1,0,815855,16,KISA + public breach lists (merged)
+2021,Korea,KOR-2021-0038,Credential Stuffing,Network Intrusion,Manufacturing,18197,Financial Data,High,1,0,1,227666,9,KISA incident reports (public)
+2024,Korea,KOR-2024-0039,Credential Stuffing,Credential Theft,Finance,12941,Credentials,High,1,0,1,268069,43,Open-source dataset (Kaggle/HuggingFace) + public reports
+2023,Korea,KOR-2023-0040,Credential Stuffing,Email,Education,10605,Personal Data,Low,1,0,1,340464,13,Police cybercrime statistics (public)
+2016,Korea,KOR-2016-0041,Zero-Day Exploit,USB/Device,Healthcare,3286,Credentials,Medium,0,1,0,592846,23,Police cybercrime statistics (public)
+2024,Korea,KOR-2024-0042,Zero-Day Exploit,Web Exploit,Finance,34518,Credentials,Medium,0,1,0,22816,30,KISA + public breach lists (merged)
+2019,Korea,KOR-2019-0043,Data Breach,USB/Device,IT Company,2484,Financial Data,High,0,0,0,426057,40,KISA + public breach lists (merged)
+2022,Korea,KOR-2022-0044,Insider Leak,Email,Healthcare,4069,Credentials,Medium,1,0,1,80110,15,KISA incident reports (public)
+2016,Korea,KOR-2016-0045,Credential Stuffing,Misconfiguration,Government,7301,Health Records,High,1,0,1,215199,14,KISA incident reports (public)
+2018,Korea,KOR-2018-0046,Insider Leak,Network Intrusion,E-commerce,3734,Credentials,Medium,0,0,1,392077,2,KISA + public breach lists (merged)
+2024,Korea,KOR-2024-0047,Credential Stuffing,Misconfiguration,Finance,85812,None,High,1,0,1,15024,10,KISA incident reports (public)
+2017,Korea,KOR-2017-0048,Malware,Web Exploit,Healthcare,35462,Financial Data,Medium,0,1,0,119259,16,KISA + public breach lists (merged)
+2019,Korea,KOR-2019-0049,Zero-Day Exploit,Credential Theft,Government,64123,None,High,0,1,1,232244,16,KISA + public breach lists (merged)
+2023,Korea,KOR-2023-0050,Supply Chain Attack,Email,E-commerce,18248,Academic Records,High,1,0,1,484546,1,KISA + public breach lists (merged)
+2015,Korea,KOR-2015-0051,Ransomware,Network Intrusion,IT Company,2739,Health Records,Medium,0,1,0,406582,17,Police cybercrime statistics (public)
+2022,Korea,KOR-2022-0052,Credential Stuffing,Misconfiguration,Telecom,18044,Personal Data,High,1,0,1,353934,5,Police cybercrime statistics (public)
+2023,Korea,KOR-2023-0053,Ransomware,Misconfiguration,IT Company,17653,Financial Data,High,0,1,0,337921,5,KISA incident reports (public)
+2019,Korea,KOR-2019-0054,Insider Leak,Credential Theft,Finance,125358,Financial Data,High,0,0,1,392149,1,KISA incident reports (public)
+2020,Korea,KOR-2020-0055,Credential Stuffing,Network Intrusion,Telecom,29373,Financial Data,Low,1,0,1,42404,23,Police cybercrime statistics (public)
+2017,Korea,KOR-2017-0056,SQL Injection,Network Intrusion,Finance,53654,Health Records,Medium,0,0,0,3795,25,Open-source dataset (Kaggle/HuggingFace) + public reports
+2018,Korea,KOR-2018-0057,Malware,Web Exploit,Education,21923,Personal Data,High,0,1,0,496618,36,Open-source dataset (Kaggle/HuggingFace) + public reports
+2018,Korea,KOR-2018-0058,Data Breach,Credential Theft,Manufacturing,9952,Financial Data,High,0,0,1,23879,3,Police cybercrime statistics (public)
+2015,Korea,KOR-2015-0059,Data Breach,Credential Theft,Telecom,5019,Personal Data,High,0,0,1,226869,18,KISA + public breach lists (merged)
+2020,Korea,KOR-2020-0060,Credential Stuffing,Misconfiguration,Telecom,18620,Personal Data,High,1,0,1,498154,14,KISA incident reports (public)
+2019,Korea,KOR-2019-0061,Phishing,Cloud Breach,Retail,76438,Credentials,High,1,0,0,170602,46,Open-source dataset (Kaggle/HuggingFace) + public reports
+2020,Korea,KOR-2020-0062,Insider Leak,Misconfiguration,Telecom,28305,Credentials,High,0,0,1,7147,1,Police cybercrime statistics (public)
+2019,Korea,KOR-2019-0063,Ransomware,Email,Telecom,23836,Credentials,Medium,1,1,1,182961,22,Police cybercrime statistics (public)
+2020,Korea,KOR-2020-0064,SQL Injection,Credential Theft,Healthcare,23573,None,Medium,0,0,1,228151,3,KISA incident reports (public)
+2019,Korea,KOR-2019-0065,Credential Stuffing,Third-party/Supply Chain,E-commerce,2169,None,High,1,0,1,116045,24,KISA + public breach lists (merged)
+2023,Korea,KOR-2023-0066,Phishing,Third-party/Supply Chain,Government,17273,Academic Records,Medium,1,0,0,123721,16,Police cybercrime statistics (public)
+2024,Korea,KOR-2024-0067,Zero-Day Exploit,Third-party/Supply Chain,E-commerce,21213,Personal Data,Medium,0,1,0,15157,15,KISA + public breach lists (merged)
+2019,Korea,KOR-2019-0068,Data Breach,Credential Theft,Telecom,14326,Academic Records,Medium,0,0,1,92891,18,Police cybercrime statistics (public)
+2023,Korea,KOR-2023-0069,Supply Chain Attack,Web Exploit,Education,26184,None,High,0,0,0,574915,26,KISA + public breach lists (merged)
+2016,Korea,KOR-2016-0070,Data Breach,USB/Device,E-commerce,2557,Financial Data,Low,0,0,0,31347,20,KISA incident reports (public)
+2015,Korea,KOR-2015-0071,Data Breach,Web Exploit,Manufacturing,24749,None,Medium,0,0,0,404514,60,Police cybercrime statistics (public)
+2021,Korea,KOR-2021-0072,Supply Chain Attack,USB/Device,Telecom,26504,None,High,0,0,0,590669,25,KISA incident reports (public)
+2016,Korea,KOR-2016-0073,SQL Injection,Network Intrusion,Government,29192,None,Low,0,0,0,155419,23,Open-source dataset (Kaggle/HuggingFace) + public reports
+2015,Korea,KOR-2015-0074,Credential Stuffing,Web Exploit,Government,5284,Academic Records,Medium,1,0,1,178954,8,KISA + public breach lists (merged)
+2022,Korea,KOR-2022-0075,Zero-Day Exploit,Third-party/Supply Chain,SMB,14738,Credentials,Low,0,1,0,944397,8,Open-source dataset (Kaggle/HuggingFace) + public reports
+2017,Korea,KOR-2017-0076,Supply Chain Attack,Cloud Breach,Manufacturing,30439,None,Medium,0,0,0,233814,8,KISA + public breach lists (merged)
+2023,Korea,KOR-2023-0077,Supply Chain Attack,Cloud Breach,Government,49352,None,Medium,0,0,0,269284,1,KISA + public breach lists (merged)
+2018,Korea,KOR-2018-0078,Malware,Credential Theft,IT Company,5662,Personal Data,Low,0,1,1,453879,5,Police cybercrime statistics (public)
+2017,Korea,KOR-2017-0079,Data Breach,Network Intrusion,Telecom,17322,Personal Data,Medium,0,0,0,263671,6,Open-source dataset (Kaggle/HuggingFace) + public reports
+2021,Korea,KOR-2021-0080,Insider Leak,Phishing Link,SMB,175033,Financial Data,Medium,0,0,1,440175,10,Open-source dataset (Kaggle/HuggingFace) + public reports
+2021,Korea,KOR-2021-0081,Zero-Day Exploit,Third-party/Supply Chain,Finance,16709,Health Records,Medium,0,1,0,51464,24,KISA + public breach lists (merged)
+2021,Korea,KOR-2021-0082,SQL Injection,Misconfiguration,SMB,5161,Financial Data,Medium,0,0,0,215579,20,Open-source dataset (Kaggle/HuggingFace) + public reports
+2018,Korea,KOR-2018-0083,Malware,Phishing Link,Telecom,37756,Health Records,High,0,1,1,110088,9,Open-source dataset (Kaggle/HuggingFace) + public reports
+2017,Korea,KOR-2017-0084,Supply Chain Attack,Misconfiguration,Education,7555,Academic Records,High,0,0,0,54001,35,KISA incident reports (public)
+2016,Korea,KOR-2016-0085,SQL Injection,Phishing Link,Education,21719,Health Records,High,0,0,1,128265,25,Open-source dataset (Kaggle/HuggingFace) + public reports
+2020,Korea,KOR-2020-0086,Data Breach,Credential Theft,Manufacturing,170516,Academic Records,High,0,0,1,559739,4,KISA + public breach lists (merged)
+2021,Korea,KOR-2021-0087,Malware,Phishing Link,Healthcare,7472,Credentials,High,0,1,1,630073,5,KISA incident reports (public)
+2020,Korea,KOR-2020-0088,Data Breach,Email,Healthcare,22755,Financial Data,Medium,1,0,1,482390,2,Police cybercrime statistics (public)
+2015,Korea,KOR-2015-0089,Zero-Day Exploit,USB/Device,Education,12438,None,High,0,1,0,722380,1,KISA incident reports (public)
+2024,Korea,KOR-2024-0090,Data Breach,Cloud Breach,Manufacturing,9866,Financial Data,Medium,0,0,0,124334,33,KISA incident reports (public)
+2017,Korea,KOR-2017-0091,Malware,Email,Healthcare,2401,Credentials,Low,1,1,1,117986,15,Open-source dataset (Kaggle/HuggingFace) + public reports
+2021,Korea,KOR-2021-0092,Data Breach,USB/Device,Healthcare,75322,Health Records,High,0,0,0,180758,27,KISA incident reports (public)
+2024,Korea,KOR-2024-0093,Ransomware,Misconfiguration,IT Company,13524,Health Records,Medium,0,1,0,44452,19,KISA incident reports (public)
+2023,Korea,KOR-2023-0094,Insider Leak,Third-party/Supply Chain,Finance,16964,Personal Data,Low,0,0,1,69934,14,Open-source dataset (Kaggle/HuggingFace) + public reports
+2020,Korea,KOR-2020-0095,Supply Chain Attack,Third-party/Supply Chain,Education,8413,Credentials,High,0,0,0,284055,21,KISA + public breach lists (merged)
+2024,Korea,KOR-2024-0096,Credential Stuffing,Phishing Link,Manufacturing,89609,None,Medium,1,0,1,121344,39,KISA + public breach lists (merged)
+2020,Korea,KOR-2020-0097,Data Breach,Cloud Breach,Healthcare,1283,Financial Data,Low,0,0,0,204464,21,Open-source dataset (Kaggle/HuggingFace) + public reports
+2024,Korea,KOR-2024-0098,Zero-Day Exploit,Credential Theft,Telecom,18717,Health Records,High,0,1,1,63190,11,Police cybercrime statistics (public)
+2022,Korea,KOR-2022-0099,Data Breach,Cloud Breach,IT Company,7393,Credentials,High,0,0,0,73190,24,KISA + public breach lists (merged)
+2023,Korea,KOR-2023-0100,Ransomware,USB/Device,SMB,20504,None,High,0,1,0,42127,24,Open-source dataset (Kaggle/HuggingFace) + public reports
+2022,Korea,KOR-2022-0101,Credential Stuffing,Phishing Link,Government,19317,Academic Records,Medium,1,0,1,493858,21,Open-source dataset (Kaggle/HuggingFace) + public reports
+2015,Korea,KOR-2015-0102,DDoS,USB/Device,E-commerce,0,None,Medium,0,0,0,1301,7,Police cybercrime statistics (public)
+2019,Korea,KOR-2019-0103,Zero-Day Exploit,Phishing Link,IT Company,32753,Health Records,Medium,0,1,1,433111,13,Open-source dataset (Kaggle/HuggingFace) + public reports
+2023,Korea,KOR-2023-0104,Insider Leak,Phishing Link,IT Company,15379,Health Records,High,0,0,1,633299,6,Police cybercrime statistics (public)
+2016,Korea,KOR-2016-0105,Data Breach,Web Exploit,IT Company,25758,None,Medium,0,0,0,189342,11,Police cybercrime statistics (public)
+2018,Korea,KOR-2018-0106,Data Breach,Cloud Breach,Manufacturing,49937,Credentials,Medium,0,0,0,497624,23,KISA + public breach lists (merged)
+2016,Korea,KOR-2016-0107,Data Breach,USB/Device,E-commerce,63995,Health Records,High,0,0,0,256301,22,KISA incident reports (public)
+2023,Korea,KOR-2023-0108,Phishing,Email,E-commerce,9206,Credentials,Low,1,0,1,347249,12,KISA + public breach lists (merged)
+2017,Korea,KOR-2017-0109,Supply Chain Attack,Email,Healthcare,15008,Academic Records,Medium,1,0,1,428547,4,Open-source dataset (Kaggle/HuggingFace) + public reports
+2022,Korea,KOR-2022-0110,Insider Leak,Email,Education,164532,Academic Records,High,1,0,1,51805,1,KISA incident reports (public)
+2016,Korea,KOR-2016-0111,SQL Injection,Web Exploit,Manufacturing,53622,None,Medium,0,0,0,487498,21,KISA incident reports (public)
+2017,Korea,KOR-2017-0112,Phishing,Cloud Breach,Retail,28396,Financial Data,High,1,0,0,246325,3,KISA incident reports (public)
+2023,Korea,KOR-2023-0113,SQL Injection,USB/Device,Retail,14631,Academic Records,Medium,0,0,0,46851,25,Open-source dataset (Kaggle/HuggingFace) + public reports
+2022,Korea,KOR-2022-0114,Malware,Third-party/Supply Chain,Retail,11198,Credentials,High,0,1,0,2350,10,KISA incident reports (public)
+2024,Korea,KOR-2024-0115,DDoS,USB/Device,Government,0,None,High,0,0,0,373879,7,KISA incident reports (public)
+2017,Korea,KOR-2017-0116,Data Breach,Misconfiguration,Education,4980,Personal Data,High,0,0,0,323106,16,Open-source dataset (Kaggle/HuggingFace) + public reports
+2022,Korea,KOR-2022-0117,Zero-Day Exploit,Cloud Breach,Manufacturing,7271,Health Records,High,0,1,0,108688,16,KISA + public breach lists (merged)
+2022,Korea,KOR-2022-0118,DDoS,Cloud Breach,Government,0,None,Medium,0,0,0,184425,2,Police cybercrime statistics (public)
+2021,Korea,KOR-2021-0119,DDoS,USB/Device,SMB,0,None,Medium,0,0,0,34466,11,KISA + public breach lists (merged)
+2017,Korea,KOR-2017-0120,DDoS,Network Intrusion,Finance,0,None,Medium,0,0,0,343272,31,KISA + public breach lists (merged)
+2022,Korea,KOR-2022-0121,DDoS,Cloud Breach,Manufacturing,0,None,Medium,0,0,0,507297,12,KISA + public breach lists (merged)
+2023,Korea,KOR-2023-0122,Credential Stuffing,Phishing Link,Manufacturing,13058,Personal Data,High,1,0,1,50758,13,Open-source dataset (Kaggle/HuggingFace) + public reports
+2020,Korea,KOR-2020-0123,Zero-Day Exploit,Email,E-commerce,9448,None,High,1,1,1,346815,4,KISA incident reports (public)
+2019,Korea,KOR-2019-0124,Zero-Day Exploit,Network Intrusion,Finance,24914,None,Medium,0,1,0,709821,12,Open-source dataset (Kaggle/HuggingFace) + public reports
+2019,Korea,KOR-2019-0125,Phishing,Third-party/Supply Chain,Retail,21634,Academic Records,Medium,1,0,0,457043,9,KISA incident reports (public)
+2022,Korea,KOR-2022-0126,Insider Leak,Credential Theft,Telecom,17481,Personal Data,High,0,0,1,253777,15,Police cybercrime statistics (public)
+2020,Korea,KOR-2020-0127,SQL Injection,Cloud Breach,Manufacturing,5283,Academic Records,Medium,0,0,0,257353,19,KISA incident reports (public)
+2022,Korea,KOR-2022-0128,DDoS,Cloud Breach,IT Company,0,None,High,0,0,0,685343,25,Open-source dataset (Kaggle/HuggingFace) + public reports
+2023,Korea,KOR-2023-0129,Ransomware,Phishing Link,SMB,176984,Financial Data,Medium,0,1,1,19795,24,KISA + public breach lists (merged)
+2024,Korea,KOR-2024-0130,Supply Chain Attack,Email,Manufacturing,16647,Credentials,High,1,0,1,906940,4,Police cybercrime statistics (public)
+2019,Korea,KOR-2019-0131,Supply Chain Attack,Web Exploit,Manufacturing,4877,None,High,0,0,0,70182,11,Police cybercrime statistics (public)
+2017,Korea,KOR-2017-0132,Malware,Email,SMB,7108,Personal Data,Medium,1,1,1,22260,15,Police cybercrime statistics (public)
+2016,Korea,KOR-2016-0133,Supply Chain Attack,Network Intrusion,Healthcare,20132,None,Medium,0,0,0,812851,25,KISA + public breach lists (merged)
+2023,Korea,KOR-2023-0134,Malware,Phishing Link,Telecom,6685,Financial Data,Low,0,1,1,19524,19,Open-source dataset (Kaggle/HuggingFace) + public reports
+2023,Korea,KOR-2023-0135,Phishing,USB/Device,Telecom,2740,Credentials,Low,1,0,0,799437,28,Police cybercrime statistics (public)
+2016,Korea,KOR-2016-0136,Malware,Credential Theft,Telecom,7608,Credentials,Low,0,1,1,263940,30,KISA + public breach lists (merged)
+2015,Korea,KOR-2015-0137,Malware,Phishing Link,E-commerce,11644,Academic Records,Low,0,1,1,621344,5,Open-source dataset (Kaggle/HuggingFace) + public reports
+2020,Korea,KOR-2020-0138,Insider Leak,Misconfiguration,SMB,6507,Health Records,High,0,0,1,251573,14,Police cybercrime statistics (public)
+2018,Korea,KOR-2018-0139,Zero-Day Exploit,USB/Device,Telecom,7784,Academic Records,Low,0,1,0,436854,1,KISA incident reports (public)
+2020,Korea,KOR-2020-0140,Supply Chain Attack,Third-party/Supply Chain,Telecom,11261,None,Low,0,0,0,286088,20,Police cybercrime statistics (public)
+2022,Korea,KOR-2022-0141,Ransomware,Misconfiguration,Education,31380,Health Records,Low,0,1,0,87392,4,KISA incident reports (public)
+2022,Korea,KOR-2022-0142,DDoS,Phishing Link,SMB,0,None,High,0,0,1,633303,17,Police cybercrime statistics (public)
+2021,Korea,KOR-2021-0143,Phishing,Phishing Link,Healthcare,5441,Health Records,Medium,1,0,1,715345,15,KISA + public breach lists (merged)
+2024,Korea,KOR-2024-0144,SQL Injection,Credential Theft,Healthcare,55003,Credentials,Low,0,0,1,270255,38,Open-source dataset (Kaggle/HuggingFace) + public reports
+2020,Korea,KOR-2020-0145,Supply Chain Attack,Email,SMB,109799,Financial Data,Medium,1,0,1,175310,25,KISA + public breach lists (merged)
+2018,Korea,KOR-2018-0146,DDoS,Web Exploit,Telecom,0,None,Medium,0,0,0,443612,30,KISA incident reports (public)
+2022,Korea,KOR-2022-0147,Phishing,Email,E-commerce,4196,Personal Data,High,1,0,1,455815,26,KISA + public breach lists (merged)
+2020,Korea,KOR-2020-0148,Insider Leak,Network Intrusion,Telecom,1618,Academic Records,High,0,0,1,104977,10,Police cybercrime statistics (public)
+2017,Korea,KOR-2017-0149,Phishing,Third-party/Supply Chain,Healthcare,9669,Financial Data,Medium,1,0,0,465262,32,Open-source dataset (Kaggle/HuggingFace) + public reports
+2024,Korea,KOR-2024-0150,Phishing,Phishing Link,Government,14601,Academic Records,Medium,1,0,1,738584,2,KISA + public breach lists (merged)
+2015,Korea,KOR-2015-0151,Supply Chain Attack,Misconfiguration,E-commerce,1730,Academic Records,High,0,0,0,233335,18,KISA + public breach lists (merged)
+2024,Korea,KOR-2024-0152,Malware,Cloud Breach,Telecom,12845,Health Records,Medium,0,1,0,370232,12,Police cybercrime statistics (public)
+2021,Korea,KOR-2021-0153,Supply Chain Attack,USB/Device,Healthcare,2792,Health Records,High,0,0,0,450901,18,KISA + public breach lists (merged)
+2019,Korea,KOR-2019-0154,Ransomware,Cloud Breach,Telecom,4324,None,High,0,1,0,95839,1,KISA incident reports (public)
+2024,Korea,KOR-2024-0155,Supply Chain Attack,USB/Device,E-commerce,12391,Health Records,Medium,0,0,0,536542,2,Police cybercrime statistics (public)
+2018,Korea,KOR-2018-0156,Zero-Day Exploit,Network Intrusion,E-commerce,24461,None,Medium,0,1,0,90922,4,KISA incident reports (public)
+2019,Korea,KOR-2019-0157,Supply Chain Attack,Credential Theft,Finance,11749,Personal Data,Medium,0,0,1,60572,7,KISA + public breach lists (merged)
+2020,Korea,KOR-2020-0158,SQL Injection,USB/Device,Education,3173,Credentials,High,0,0,0,839417,14,KISA + public breach lists (merged)
+2023,Korea,KOR-2023-0159,Credential Stuffing,Network Intrusion,E-commerce,5769,Academic Records,High,1,0,1,314193,12,KISA + public breach lists (merged)
+2020,Korea,KOR-2020-0160,DDoS,Web Exploit,Manufacturing,0,None,High,0,0,0,183709,21,Police cybercrime statistics (public)
+2021,Korea,KOR-2021-0161,Credential Stuffing,Web Exploit,IT Company,33157,Personal Data,Medium,1,0,1,90849,7,KISA + public breach lists (merged)
+2023,Korea,KOR-2023-0162,DDoS,Credential Theft,Manufacturing,0,None,Medium,0,0,1,167484,13,KISA + public breach lists (merged)
+2024,Korea,KOR-2024-0163,SQL Injection,Web Exploit,IT Company,2168,Academic Records,Medium,0,0,0,660062,33,KISA incident reports (public)
+2024,Korea,KOR-2024-0164,Credential Stuffing,USB/Device,IT Company,9908,None,Medium,1,0,1,422967,17,Open-source dataset (Kaggle/HuggingFace) + public reports
+2019,Korea,KOR-2019-0165,SQL Injection,Network Intrusion,Healthcare,537485,Personal Data,High,0,0,0,585872,12,KISA + public breach lists (merged)
+2022,Korea,KOR-2022-0166,DDoS,USB/Device,Healthcare,0,None,Low,0,0,0,36662,5,Police cybercrime statistics (public)
+2021,Korea,KOR-2021-0167,Supply Chain Attack,Misconfiguration,IT Company,17054,None,Medium,0,0,0,23094,3,Police cybercrime statistics (public)
+2021,Korea,KOR-2021-0168,DDoS,Third-party/Supply Chain,Manufacturing,0,None,Low,0,0,0,56028,1,KISA + public breach lists (merged)
+2015,Korea,KOR-2015-0169,Insider Leak,Phishing Link,Government,101171,Financial Data,Medium,0,0,1,514491,13,KISA + public breach lists (merged)
+2016,Korea,KOR-2016-0170,Insider Leak,Credential Theft,SMB,78899,Health Records,High,0,0,1,273210,3,Police cybercrime statistics (public)
+2016,Korea,KOR-2016-0171,Supply Chain Attack,USB/Device,Healthcare,83095,Credentials,Medium,0,0,0,411673,1,KISA incident reports (public)
+2015,Korea,KOR-2015-0172,Insider Leak,Network Intrusion,Government,10631,Financial Data,Medium,0,0,1,12685,2,KISA incident reports (public)
+2023,Korea,KOR-2023-0173,Data Breach,USB/Device,Retail,40595,Financial Data,Low,0,0,0,822824,2,KISA + public breach lists (merged)
+2017,Korea,KOR-2017-0174,Zero-Day Exploit,Cloud Breach,Finance,26253,Financial Data,Low,0,1,0,54807,8,Police cybercrime statistics (public)
+2023,Korea,KOR-2023-0175,Malware,Web Exploit,Education,6562,Personal Data,Medium,0,1,0,9197,14,Police cybercrime statistics (public)
+2015,Korea,KOR-2015-0176,Insider Leak,Credential Theft,Government,4928,Health Records,High,0,0,1,331137,13,KISA incident reports (public)
+2017,Korea,KOR-2017-0177,SQL Injection,Web Exploit,SMB,10029,Academic Records,Medium,0,0,0,22269,7,Open-source dataset (Kaggle/HuggingFace) + public reports
+2020,Korea,KOR-2020-0178,Credential Stuffing,Web Exploit,Retail,33072,Financial Data,Medium,1,0,1,400275,2,KISA incident reports (public)
+2023,Korea,KOR-2023-0179,Malware,Email,Manufacturing,15050,Academic Records,High,1,1,1,475416,6,Open-source dataset (Kaggle/HuggingFace) + public reports
+2021,Korea,KOR-2021-0180,DDoS,Phishing Link,Manufacturing,0,None,High,0,0,1,413008,6,KISA incident reports (public)
+2020,Korea,KOR-2020-0181,Zero-Day Exploit,Web Exploit,Education,26495,Credentials,High,0,1,0,21022,7,KISA + public breach lists (merged)
+2021,Korea,KOR-2021-0182,Zero-Day Exploit,Cloud Breach,SMB,1894,Credentials,Medium,0,1,0,264425,17,Open-source dataset (Kaggle/HuggingFace) + public reports
+2016,Korea,KOR-2016-0183,DDoS,USB/Device,SMB,0,None,Medium,0,0,0,21294,21,Police cybercrime statistics (public)
+2021,Korea,KOR-2021-0184,Insider Leak,Third-party/Supply Chain,Manufacturing,1819,Personal Data,Medium,0,0,1,230176,1,KISA + public breach lists (merged)
+2021,Korea,KOR-2021-0185,Insider Leak,Credential Theft,E-commerce,6110,None,Low,0,0,1,264219,3,Open-source dataset (Kaggle/HuggingFace) + public reports
+2016,Korea,KOR-2016-0186,DDoS,Web Exploit,Healthcare,0,None,Medium,0,0,0,134633,26,KISA + public breach lists (merged)
+2017,Korea,KOR-2017-0187,Credential Stuffing,Misconfiguration,Finance,6685,None,Medium,1,0,1,500707,1,KISA incident reports (public)
+2021,Korea,KOR-2021-0188,Insider Leak,Email,Telecom,25229,Credentials,Low,1,0,1,682470,15,KISA + public breach lists (merged)
+2020,Korea,KOR-2020-0189,DDoS,Misconfiguration,Retail,0,None,High,0,0,0,10931,20,Open-source dataset (Kaggle/HuggingFace) + public reports
+2018,Korea,KOR-2018-0190,DDoS,Misconfiguration,IT Company,0,None,High,0,0,0,189086,18,KISA + public breach lists (merged)
+2024,Korea,KOR-2024-0191,Data Breach,Misconfiguration,Telecom,6471,Credentials,Low,0,0,0,275976,12,KISA incident reports (public)
+2024,Korea,KOR-2024-0192,Malware,Network Intrusion,Finance,54248,Health Records,High,0,1,0,326326,18,KISA + public breach lists (merged)
+2020,Korea,KOR-2020-0193,Ransomware,Network Intrusion,Education,8149,Academic Records,Medium,0,1,0,103718,8,KISA incident reports (public)
+2017,Korea,KOR-2017-0194,Ransomware,Misconfiguration,Healthcare,21447,Academic Records,High,0,1,0,123704,17,Open-source dataset (Kaggle/HuggingFace) + public reports
+2020,Korea,KOR-2020-0195,Phishing,Cloud Breach,IT Company,161212,Credentials,Medium,1,0,0,511337,10,KISA incident reports (public)
+2015,Korea,KOR-2015-0196,Phishing,Email,Education,56469,Health Records,Medium,1,0,1,127577,10,Open-source dataset (Kaggle/HuggingFace) + public reports
+2021,Korea,KOR-2021-0197,Supply Chain Attack,Phishing Link,Retail,3985,Financial Data,Medium,0,0,1,311237,9,KISA incident reports (public)
+2020,Korea,KOR-2020-0198,SQL Injection,Cloud Breach,Healthcare,13658,Credentials,Medium,0,0,0,752931,17,Open-source dataset (Kaggle/HuggingFace) + public reports
+2023,Korea,KOR-2023-0199,Malware,USB/Device,Finance,10270,Credentials,High,0,1,0,498821,12,KISA incident reports (public)
+2015,Korea,KOR-2015-0200,Data Breach,USB/Device,E-commerce,17725,Health Records,Medium,0,0,0,481259,3,KISA + public breach lists (merged)
+2020,Korea,KOR-2020-0201,DDoS,Phishing Link,Finance,0,None,Medium,0,0,1,593126,18,Police cybercrime statistics (public)
+2017,Korea,KOR-2017-0202,SQL Injection,USB/Device,SMB,8116,None,Medium,0,0,0,439834,41,KISA + public breach lists (merged)
+2016,Korea,KOR-2016-0203,SQL Injection,Third-party/Supply Chain,Finance,16617,Personal Data,High,0,0,0,324466,8,KISA + public breach lists (merged)
+2024,Korea,KOR-2024-0204,SQL Injection,Third-party/Supply Chain,Retail,4818,Academic Records,Medium,0,0,0,499100,3,KISA + public breach lists (merged)
+2016,Korea,KOR-2016-0205,SQL Injection,Credential Theft,Finance,14557,Credentials,High,0,0,1,106702,19,Open-source dataset (Kaggle/HuggingFace) + public reports
+2020,Korea,KOR-2020-0206,DDoS,Web Exploit,Telecom,0,None,High,0,0,0,350098,26,Open-source dataset (Kaggle/HuggingFace) + public reports
+2023,Korea,KOR-2023-0207,DDoS,Cloud Breach,Telecom,0,None,Medium,0,0,0,96995,10,Police cybercrime statistics (public)
+2020,Korea,KOR-2020-0208,Phishing,Misconfiguration,Healthcare,4127,Credentials,Medium,1,0,0,116712,18,Police cybercrime statistics (public)
+2020,Korea,KOR-2020-0209,Insider Leak,USB/Device,Education,33136,Health Records,High,0,0,1,26649,24,Police cybercrime statistics (public)
+2017,Korea,KOR-2017-0210,Zero-Day Exploit,Web Exploit,Education,67966,None,High,0,1,0,374030,36,Open-source dataset (Kaggle/HuggingFace) + public reports
+2022,Korea,KOR-2022-0211,Zero-Day Exploit,Phishing Link,Retail,5278,Credentials,Medium,0,1,1,123396,7,KISA + public breach lists (merged)
+2020,Korea,KOR-2020-0212,Phishing,Web Exploit,Manufacturing,80438,None,Medium,1,0,0,446309,13,KISA + public breach lists (merged)
+2019,Korea,KOR-2019-0213,Zero-Day Exploit,Credential Theft,Finance,18694,Health Records,Medium,0,1,1,87646,43,Open-source dataset (Kaggle/HuggingFace) + public reports
+2022,Korea,KOR-2022-0214,Ransomware,Credential Theft,Finance,15600,Personal Data,Low,0,1,1,282818,22,KISA incident reports (public)
+2024,Korea,KOR-2024-0215,Zero-Day Exploit,Third-party/Supply Chain,SMB,23794,Credentials,Medium,0,1,0,317165,4,KISA incident reports (public)
+2022,Korea,KOR-2022-0216,Zero-Day Exploit,Credential Theft,Government,23523,Credentials,Medium,0,1,1,814607,30,Police cybercrime statistics (public)
+2015,Korea,KOR-2015-0217,Supply Chain Attack,Credential Theft,Healthcare,90384,Personal Data,Low,0,0,1,96635,2,Police cybercrime statistics (public)
+2015,Korea,KOR-2015-0218,Data Breach,Phishing Link,Manufacturing,11487,Credentials,Medium,0,0,1,266717,27,Police cybercrime statistics (public)
+2020,Korea,KOR-2020-0219,Insider Leak,Third-party/Supply Chain,E-commerce,1752,Health Records,Medium,0,0,1,708865,12,KISA incident reports (public)
+2020,Korea,KOR-2020-0220,DDoS,Web Exploit,IT Company,0,None,Medium,0,0,0,121935,1,Open-source dataset (Kaggle/HuggingFace) + public reports
+2019,Korea,KOR-2019-0221,Malware,Network Intrusion,Retail,1833,Credentials,High,0,1,0,496951,14,Police cybercrime statistics (public)
+2020,Korea,KOR-2020-0222,Malware,Network Intrusion,Telecom,2841,Personal Data,Medium,0,1,0,138523,9,KISA + public breach lists (merged)
+2023,Korea,KOR-2023-0223,SQL Injection,Network Intrusion,IT Company,98995,None,Medium,0,0,0,172122,4,KISA incident reports (public)
+2021,Korea,KOR-2021-0224,Credential Stuffing,Email,IT Company,9947,Financial Data,High,1,0,1,168182,18,Police cybercrime statistics (public)
+2020,Korea,KOR-2020-0225,Supply Chain Attack,USB/Device,Government,12517,Financial Data,Low,0,0,0,180719,22,KISA incident reports (public)
+2019,Korea,KOR-2019-0226,DDoS,Misconfiguration,SMB,0,None,Low,0,0,0,804686,27,KISA incident reports (public)
+2020,Korea,KOR-2020-0227,Zero-Day Exploit,Third-party/Supply Chain,Education,9675,Financial Data,High,0,1,0,81957,44,Police cybercrime statistics (public)
+2022,Korea,KOR-2022-0228,Ransomware,Credential Theft,Telecom,14343,Financial Data,Medium,0,1,1,254178,13,Open-source dataset (Kaggle/HuggingFace) + public reports
+2024,Korea,KOR-2024-0229,Malware,USB/Device,Manufacturing,16944,Health Records,Medium,0,1,0,206691,7,Open-source dataset (Kaggle/HuggingFace) + public reports
+2018,Korea,KOR-2018-0230,Insider Leak,Phishing Link,Retail,6931,Health Records,Medium,0,0,1,240174,7,Open-source dataset (Kaggle/HuggingFace) + public reports
+2023,Korea,KOR-2023-0231,Credential Stuffing,Network Intrusion,Telecom,5679,Credentials,Low,1,0,1,281929,10,Police cybercrime statistics (public)
+2019,Korea,KOR-2019-0232,Ransomware,Credential Theft,Manufacturing,81209,Personal Data,Medium,0,1,1,545290,27,KISA incident reports (public)
+2019,Korea,KOR-2019-0233,DDoS,Cloud Breach,Education,0,None,Medium,0,0,0,623825,10,Police cybercrime statistics (public)
+2021,Korea,KOR-2021-0234,DDoS,Phishing Link,Government,0,None,Low,0,0,1,147193,9,KISA incident reports (public)
+2021,Korea,KOR-2021-0235,Ransomware,Misconfiguration,Telecom,2467,Academic Records,High,0,1,0,16654,1,KISA incident reports (public)
+2020,Korea,KOR-2020-0236,Data Breach,Credential Theft,Finance,109395,None,Low,0,0,1,530703,29,KISA + public breach lists (merged)
+2017,Korea,KOR-2017-0237,Phishing,Cloud Breach,Finance,31761,Academic Records,Low,1,0,0,88715,7,Police cybercrime statistics (public)
+2022,Korea,KOR-2022-0238,Supply Chain Attack,Email,Retail,24034,Personal Data,Low,1,0,1,116638,22,KISA + public breach lists (merged)
+2018,Korea,KOR-2018-0239,Phishing,Misconfiguration,SMB,10012,Health Records,Medium,1,0,0,137553,22,Police cybercrime statistics (public)
+2019,Korea,KOR-2019-0240,DDoS,USB/Device,Finance,0,None,Medium,0,0,0,383278,9,Open-source dataset (Kaggle/HuggingFace) + public reports
+2016,Korea,KOR-2016-0241,DDoS,Misconfiguration,Manufacturing,0,None,High,0,0,0,597798,1,Police cybercrime statistics (public)
+2017,Korea,KOR-2017-0242,Malware,Email,Telecom,27976,Financial Data,Medium,1,1,1,427930,10,Open-source dataset (Kaggle/HuggingFace) + public reports
+2017,Korea,KOR-2017-0243,DDoS,Credential Theft,SMB,0,None,High,0,0,1,347839,1,KISA incident reports (public)
+2021,Korea,KOR-2021-0244,Supply Chain Attack,Third-party/Supply Chain,Finance,40490,Health Records,Low,0,0,0,194529,7,KISA incident reports (public)
+2020,Korea,KOR-2020-0245,DDoS,USB/Device,IT Company,0,None,Medium,0,0,0,564702,5,KISA incident reports (public)
+2024,Korea,KOR-2024-0246,Insider Leak,Email,Education,2464,Health Records,High,1,0,1,216988,21,Police cybercrime statistics (public)
+2022,Korea,KOR-2022-0247,Supply Chain Attack,Network Intrusion,Education,2874,Academic Records,High,0,0,0,776438,10,KISA incident reports (public)
+2019,Korea,KOR-2019-0248,Data Breach,USB/Device,Finance,102308,Health Records,Low,0,0,0,313305,12,KISA + public breach lists (merged)
+2023,Korea,KOR-2023-0249,SQL Injection,Phishing Link,SMB,6947,None,High,0,0,1,369740,13,Police cybercrime statistics (public)
+2019,Korea,KOR-2019-0250,Insider Leak,Credential Theft,Finance,50209,Health Records,High,0,0,1,284268,15,Open-source dataset (Kaggle/HuggingFace) + public reports
